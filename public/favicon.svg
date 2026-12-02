@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#14000f"/>
+  <path fill="#ff52eb" d="M32 22C29 15 18 16 18 25 18 31 25 35 32 41 39 35 46 31 46 25 46 16 35 15 32 22z" transform="translate(0 -10) scale(1)"/>
+  <text x="32" y="55" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="900" font-size="22" fill="#ffe3fc">SNL</text>
+  <path fill="#fe98fb" d="M10 12c-1.5-2.4-5-1.6-5 1.2 0 2 2.5 3.6 5 5.6 2.5-2 5-3.600 5-5.600 0-2.800-3.500-3.600-5-1.200z"/>
+  <path fill="#fe98fb" d="M54 12c-1.500-2.400-5-1.600-5 1.200 0 2 2.500 3.600 5 5.600 2.500-2 5-3.600 5-5.600 0-2.800-3.500-3.600-5-1.200z"/>
+</svg>
